@@ -1,0 +1,9 @@
+# Default dataset configuration
+dataset:
+  name: "mnist"
+  root: "./data"
+  batch_size: 64
+  num_workers: 4
+  shuffle: true
+  download: true
+  train_split: 0.9  # Split ratio for train/val

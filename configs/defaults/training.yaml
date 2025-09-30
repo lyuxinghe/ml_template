@@ -1,0 +1,16 @@
+# Default training configuration
+training:
+  epochs: 10
+  learning_rate: 0.001
+  optimizer: "adam"
+  weight_decay: 0.0001
+  scheduler: "step"
+  scheduler_step_size: 5
+  scheduler_gamma: 0.5
+  seed: 42
+  device: 0  # GPU ID (0, 1, 2, ...) or "cpu". Defaults to GPU 0 if available
+  log_interval: 10  # Log every N batches
+  checkpoint_dir: "./checkpoints"
+  save_every: 5  # Save checkpoint every N epochs
+  resume: null  # Path to checkpoint to resume from
+  verbose: false  # If true, only show tqdm bars. If false, show tqdm + detailed logs

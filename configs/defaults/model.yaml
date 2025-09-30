@@ -1,0 +1,7 @@
+# Default model configuration
+model:
+  name: "SimpleCNN"
+  input_channels: 1
+  hidden_channels: [32, 64]
+  num_classes: 10
+  dropout: 0.5

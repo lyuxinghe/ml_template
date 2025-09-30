@@ -1,0 +1,23 @@
+# Basic MNIST experiment configuration
+# This config will override the defaults
+
+experiment:
+  name: "mnist_basic_experiment"
+  description: "Basic MNIST classification with SimpleCNN"
+
+# Override dataset defaults
+dataset:
+  batch_size: 128
+  num_workers: 2
+
+# Override model defaults (if needed)
+model:
+  hidden_channels: [32, 64, 128]
+  dropout: 0.3
+
+# Override training defaults
+training:
+  epochs: 15
+  learning_rate: 0.0005
+  save_every: 5
+  # device: 1  # Uncomment to specify GPU (0, 1, 2, ...) or "cpu"
